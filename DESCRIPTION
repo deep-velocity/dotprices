@@ -1,0 +1,16 @@
+Package: dotprices
+Type: Package
+Title: State Transportation Department Unit Price Quartiles
+Version: 0.1.0
+Authors@R: person("Colton", "Heil", email = "colton@deepvelocity.ai", role = c("aut", "cre"))
+Description: Historical winning bid unit price quartiles for road construction
+    pay items across 21 US states. Includes units, sample size bands,
+    aggregation windows and links to state summaries. Data are drawn from
+    the December 21, 2026 release of the VelocityBids public bid benchmarks.
+License: CC BY 4.0
+URL: https://www.velocitybids.ai/unit-prices,
+    https://github.com/deep-velocity/dotprices
+BugReports: https://github.com/deep-velocity/dotprices/issues
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 3.5.0)
